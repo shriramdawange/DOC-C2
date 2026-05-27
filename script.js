@@ -64,10 +64,70 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
-    const highlightCards = document.querySelectorAll('.highlight-card, .why-choose-card');
+    const highlightCards = document.querySelectorAll('.highlight-card, .why-choose-card, .product-card, .testimonial-card');
     highlightCards.forEach(function(card) {
         card.addEventListener('mouseenter', function() {
             this.style.transition = 'all 0.3s ease';
         });
+    });
+    
+    function createParticles() {
+        const particlesContainer = document.getElementById('particles');
+        if (!particlesContainer) return;
+        
+        const particleCount = 30;
+        
+        for (let i = 0; i < particleCount; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.top = Math.random() * 100 + 100 + '%';
+            particle.style.width = Math.random() * 10 + 5 + 'px';
+            particle.style.height = particle.style.width;
+            particle.style.animationDelay = Math.random() * 8 + 's';
+            particle.style.animationDuration = (Math.random() * 10 + 8) + 's';
+            
+            const colors = ['rgba(0, 204, 153, 0.4)', 'rgba(0, 102, 204, 0.3)', 'rgba(74, 144, 226, 0.3)'];
+            particle.style.background = colors[Math.floor(Math.random() * colors.length)];
+            
+            particlesContainer.appendChild(particle);
+        }
+    }
+    
+    createParticles();
+    
+    const counters = document.querySelectorAll('.stat-number');
+    const speed = 200;
+    
+    const counterObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                const counter = entry.target;
+                const updateCount = () => {
+                    const target = parseInt(counter.getAttribute('data-target')) || parseInt(counter.innerText);
+                    let count = 0;
+                    const increment = target / speed;
+                    
+                    const animate = () => {
+                        if (count < target) {
+                            count += increment;
+                            counter.innerText = Math.ceil(count) + (counter.innerText.includes('+') ? '+' : '');
+                            requestAnimationFrame(animate);
+                        } else {
+                            counter.innerText = target + (counter.innerText.includes('+') ? '+' : '');
+                        }
+                    };
+                    animate();
+                };
+                
+                updateCount();
+                counterObserver.unobserve(counter);
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    counters.forEach(function(counter) {
+        counterObserver.observe(counter);
     });
 });

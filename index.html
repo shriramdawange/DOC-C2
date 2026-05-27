@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mulberry Gardenhouse - Premium Garden Shop & Nursery in Pune</title>
+    <title>SmileCare Dental Clinic - Professional Dental Care</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -13,14 +13,16 @@
         <div class="container">
             <div class="header-content">
                 <div class="logo">
-                    <img src="https://lh3.googleusercontent.com/a-/ALV-UjVCb5gf1suGrXEKTHyE9aeC5VA5Xr9eGXB6FTRtjDbwcvrBEvY=w72-h72-p-rp-mo-br100" alt="Mulberry Gardenhouse Logo" class="logo-image">
-                    <h1>MULBERRY GARDENHOUSE</h1>
+                    <div class="logo-image" style="display: flex; align-items: center; justify-content: center; background: var(--color-primary);">
+                        <i class="fas fa-tooth" style="font-size: 24px; color: white;"></i>
+                    </div>
+                    <h1>SMILECARE DENTAL</h1>
                 </div>
                 <nav class="nav" id="nav">
                     <a href="#home" class="nav-link">Home</a>
                     <a href="#about" class="nav-link">About</a>
-                    <a href="#products" class="nav-link">Plants & Products</a>
-                    <a href="#highlights" class="nav-link">Highlights</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#highlights" class="nav-link">Why Us</a>
                     <a href="#gallery" class="nav-link">Gallery</a>
                     <a href="#contact" class="nav-link">Contact</a>
                 </nav>
@@ -33,18 +35,39 @@
 
     <section class="hero" id="home">
         <div class="hero-bg">
-            <img src="Img/hero.png" alt="Garden Shop" class="hero-image">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1920" alt="Dental Clinic" class="hero-image">
             <div class="hero-overlay"></div>
         </div>
+        
+        <div class="hero-particles" id="particles"></div>
+        
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Discover Green Paradise</h1>
-                <p class="hero-subtitle">Premium plants, garden essentials, and expert care for your green space. Welcome to Mulberry Gardenhouse.</p>
-                <div class="hero-buttons">
-                    <a href="#products" class="btn btn-primary">
-                        <i class="fas fa-seedling"></i> Explore Plants
+                <div class="hero-icon animate-float">
+                    <i class="fas fa-tooth" style="font-size: 80px; color: var(--color-secondary);"></i>
+                </div>
+                <h1 class="hero-title" style="animation: slideInUp 1s ease-out;">Your Smile, Our Priority</h1>
+                <p class="hero-subtitle" style="animation: slideInUp 1s ease-out 0.2s both;">Experience exceptional dental care with our team of expert dentists. We combine modern technology with compassionate care to give you the healthy, beautiful smile you deserve.</p>
+                <div class="hero-buttons" style="animation: slideInUp 1s ease-out 0.4s both;">
+                    <a href="#contact" class="btn btn-primary animate-glow">
+                        <i class="fas fa-calendar-check"></i> Book Appointment
                     </a>
-                    <a href="#gallery" class="btn btn-secondary">View Gallery</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+                
+                <div class="hero-stats" style="display: flex; gap: 60px; justify-content: center; margin-top: 60px; animation: fadeIn 1s ease-out 0.6s both;">
+                    <div class="hero-stat">
+                        <div class="stat-number" data-target="15" style="font-size: 48px; font-weight: 700; color: var(--color-secondary); font-family: 'Playfair Display', serif;">0+</div>
+                        <div class="stat-label" style="font-size: 14px; color: rgba(255,255,255,0.8); letter-spacing: 1px;">Years Experience</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number" data-target="5000" style="font-size: 48px; font-weight: 700; color: var(--color-secondary); font-family: 'Playfair Display', serif;">0+</div>
+                        <div class="stat-label" style="font-size: 14px; color: rgba(255,255,255,0.8); letter-spacing: 1px;">Happy Patients</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-number" style="font-size: 48px; font-weight: 700; color: var(--color-secondary); font-family: 'Playfair Display', serif;">5★</div>
+                        <div class="stat-label" style="font-size: 14px; color: rgba(255,255,255,0.8); letter-spacing: 1px;">Rating</div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -59,34 +82,25 @@
             <div class="about-content">
                 <div class="about-text">
                     <div class="section-label">Discover</div>
-                    <h2 class="section-title">Your Green Paradise Destination</h2>
-                    <p class="about-description">Welcome to Mulberry Gardenhouse, your premier garden shop and nursery in Pune. We offer a wide variety of premium plants, garden essentials, and expert gardening advice to help you create your perfect green space.</p>
+                    <h2 class="section-title">Comprehensive Dental Excellence</h2>
+                    <p class="about-description">Welcome to SmileCare Dental Clinic, where your oral health is our top priority. With years of experience and a commitment to excellence, our team provides comprehensive dental services in a comfortable and modern environment.</p>
                     <div class="about-features">
                         <div class="about-feature">
                             <div class="about-feature-icon">
-                                <i class="fas fa-seedling"></i>
+                                <i class="fas fa-user-md"></i>
                             </div>
                             <div class="about-feature-text">
-                                <h4>Premium Plants</h4>
-                                <p>Wide variety of healthy plants</p>
+                                <h4>Expert Dentists</h4>
+                                <p>Highly qualified dental professionals</p>
                             </div>
                         </div>
                         <div class="about-feature">
                             <div class="about-feature-icon">
-                                <i class="fas fa-hands-helping"></i>
+                                <i class="fas fa-microscope"></i>
                             </div>
                             <div class="about-feature-text">
-                                <h4>Expert Advice</h4>
-                                <p>Professional gardening guidance</p>
-                            </div>
-                        </div>
-                        <div class="about-feature">
-                            <div class="about-feature-icon">
-                                <i class="fas fa-flower"></i>
-                            </div>
-                            <div class="about-feature-text">
-                                <h4>Garden Essentials</h4>
-                                <p>Pots, soil, tools & more</p>
+                                <h4>Modern Technology</h4>
+                                <p>State-of-the-art dental equipment</p>
                             </div>
                         </div>
                         <div class="about-feature">
@@ -94,14 +108,23 @@
                                 <i class="fas fa-heart"></i>
                             </div>
                             <div class="about-feature-text">
-                                <h4>Passionate Team</h4>
-                                <p>Plant lovers dedicated to you</p>
+                                <h4>Compassionate Care</h4>
+                                <p>Gentle and patient-friendly approach</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="about-feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="about-feature-text">
+                                <h4>Flexible Hours</h4>
+                                <p>Convenient appointment scheduling</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="about-images">
-                    <img src="Img/hero2.png" alt="Gardenhouse Exterior" class="about-image">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800" alt="Dental Clinic Interior" class="about-image">
                 </div>
             </div>
         </div>
@@ -111,89 +134,89 @@
         <div class="container">
             <div class="owner-content">
                 <div class="owner-image">
-                    <img src="Img/owner.png" alt="Owner of Mulberry Gardenhouse">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Dr. Sarah Johnson - Chief Dentist">
                 </div>
                 <div class="owner-text">
-                    <div class="section-label">Meet Your Gardener</div>
-                    <h2 class="section-title">Welcome to Mulberry Gardenhouse</h2>
-                    <p class="owner-description">Hello! I'm passionate about plants and helping people create beautiful green spaces. At Mulberry Gardenhouse, we believe that everyone deserves to experience the joy of gardening. Every plant in our nursery is carefully selected and nurtured with love.</p>
-                    <p class="owner-description">I look forward to helping you find the perfect plants for your home and garden. Let's grow together!</p>
+                    <div class="section-label">Meet Our Doctor</div>
+                    <h2 class="section-title">Dr. Sarah Johnson, DDS</h2>
+                    <p class="owner-description">Hello! I'm Dr. Sarah Johnson, and I've dedicated my career to helping patients achieve optimal oral health. With over 15 years of experience in cosmetic and general dentistry, I believe that everyone deserves a healthy, confident smile.</p>
+                    <p class="owner-description">At SmileCare Dental, we combine advanced dental techniques with a warm, welcoming atmosphere. My team and I are committed to providing personalized care that meets your unique needs.</p>
                     <div class="owner-signature">
                         <div class="signature-line"></div>
-                        <h4>Warm regards,</h4>
-                        <h3 class="owner-name">The Mulberry Gardenhouse Team</h3>
+                        <h4>With care and expertise,</h4>
+                        <h3 class="owner-name">Dr. Sarah Johnson</h3>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="products" id="products">
+    <section class="products" id="services">
         <div class="container">
             <div class="section-header">
-                <div class="section-label">Our Plants</div>
-                <h2 class="section-title">Beautiful Plants & Products</h2>
-                <p class="section-subtitle">Bring a piece of Mulberry Gardenhouse home with our curated collection of plants and products.</p>
+                <div class="section-label">Our Services</div>
+                <h2 class="section-title">Comprehensive Dental Services</h2>
+                <p class="section-subtitle">We offer a wide range of dental treatments to keep your smile healthy and beautiful.</p>
             </div>
             <div class="products-grid">
                 <div class="product-card">
                     <div class="product-image">
-                        <img src="Img/unnamed (11).png" alt="Monstera Deliciosa">
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600" alt="General Dentistry">
                         <div class="product-badge">Popular</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-name">Monstera Deliciosa</h3>
-                        <p class="product-description">Beautiful tropical plant with large, glossy leaves</p>
+                        <h3 class="product-name">General Dentistry</h3>
+                        <p class="product-description">Routine checkups, cleanings, and preventive care</p>
                         <div class="product-footer">
-                            <span class="product-price">₹899</span>
-                            <a href="https://wa.me/919876543210?text=I'm interested in Monstera Deliciosa" class="btn btn-small" target="_blank">
-                                <i class="fab fa-whatsapp"></i> Buy Now
+                            <span class="product-price">From ₹500</span>
+                            <a href="https://wa.me/919876543210?text=I'm interested in General Dentistry" class="btn btn-small" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Book Now
                             </a>
                         </div>
                     </div>
                 </div>
                 <div class="product-card">
                     <div class="product-image">
-                        <img src="Img/unnamed (12).png" alt="Snake Plant">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600" alt="Cosmetic Dentistry">
                         <div class="product-badge new">New</div>
                     </div>
                     <div class="product-info">
-                        <h3 class="product-name">Snake Plant</h3>
-                        <p class="product-description">Low-maintenance air purifying plant</p>
+                        <h3 class="product-name">Cosmetic Dentistry</h3>
+                        <p class="product-description">Teeth whitening, veneers, and smile makeovers</p>
                         <div class="product-footer">
-                            <span class="product-price">₹499</span>
-                            <a href="https://wa.me/919876543210?text=I'm interested in Snake Plant" class="btn btn-small" target="_blank">
-                                <i class="fab fa-whatsapp"></i> Buy Now
+                            <span class="product-price">From ₹2,999</span>
+                            <a href="https://wa.me/919876543210?text=I'm interested in Cosmetic Dentistry" class="btn btn-small" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Book Now
                             </a>
                         </div>
                     </div>
                 </div>
                 <div class="product-card">
                     <div class="product-image">
-                        <img src="Img/unnamed (6).png" alt="Fiddle Leaf Fig">
+                        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600" alt="Orthodontics">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-name">Fiddle Leaf Fig</h3>
-                        <p class="product-description">Stunning statement plant for your home</p>
+                        <h3 class="product-name">Orthodontics</h3>
+                        <p class="product-description">Braces and aligners for straight, beautiful teeth</p>
                         <div class="product-footer">
-                            <span class="product-price">₹1,299</span>
-                            <a href="https://wa.me/919876543210?text=I'm interested in Fiddle Leaf Fig" class="btn btn-small" target="_blank">
-                                <i class="fab fa-whatsapp"></i> Buy Now
+                            <span class="product-price">From ₹15,000</span>
+                            <a href="https://wa.me/919876543210?text=I'm interested in Orthodontics" class="btn btn-small" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Book Now
                             </a>
                         </div>
                     </div>
                 </div>
                 <div class="product-card">
                     <div class="product-image">
-                        <img src="Img/unnamed (9).png" alt="Peace Lily">
+                        <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600" alt="Dental Implants">
                     </div>
                     <div class="product-info">
-                        <h3 class="product-name">Peace Lily</h3>
-                        <p class="product-description">Elegant flowering plant that brings calm</p>
+                        <h3 class="product-name">Dental Implants</h3>
+                        <p class="product-description">Permanent tooth replacement solutions</p>
                         <div class="product-footer">
-                            <span class="product-price">₹699</span>
-                            <a href="https://wa.me/919876543210?text=I'm interested in Peace Lily" class="btn btn-small" target="_blank">
-                                <i class="fab fa-whatsapp"></i> Buy Now
+                            <span class="product-price">From ₹25,000</span>
+                            <a href="https://wa.me/919876543210?text=I'm interested in Dental Implants" class="btn btn-small" target="_blank">
+                                <i class="fab fa-whatsapp"></i> Book Now
                             </a>
                         </div>
                     </div>
@@ -206,79 +229,79 @@
         <div class="container">
             <div class="section-header">
                 <div class="section-label">Our Offerings</div>
-                <h2 class="section-title">Garden Shop Highlights</h2>
+                <h2 class="section-title">Clinic Highlights</h2>
             </div>
             <div class="highlights-grid">
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/hero.png" alt="Indoor Plants">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600" alt="Preventive Care">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-leaf"></i>
+                            <i class="fas fa-shield-alt"></i>
                         </div>
-                        <h3>Indoor Plants</h3>
-                        <p>Beautiful air-purifying plants to brighten up your home and office.</p>
+                        <h3>Preventive Care</h3>
+                        <p>Regular checkups and cleanings to maintain excellent oral health.</p>
                     </div>
                 </div>
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/hero2.png" alt="Outdoor Plants">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600" alt="Emergency Services">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-seedling"></i>
+                            <i class="fas fa-ambulance"></i>
                         </div>
-                        <h3>Outdoor Plants</h3>
-                        <p>Perfect plants for your garden, balcony, or outdoor spaces.</p>
+                        <h3>Emergency Services</h3>
+                        <p>Quick response for dental emergencies and urgent care needs.</p>
                     </div>
                 </div>
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/home2.png" alt="Garden Pots">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Pediatric Dentistry">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-mug-hot"></i>
+                            <i class="fas fa-child"></i>
                         </div>
-                        <h3>Garden Pots</h3>
-                        <p>Stylish and durable pots in various sizes, colors, and materials.</p>
+                        <h3>Pediatric Dentistry</h3>
+                        <p>Gentle and fun dental care for children of all ages.</p>
                     </div>
                 </div>
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/unnamed (5).png" alt="Garden Soil">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600" alt="Sedation Dentistry">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-tint"></i>
+                            <i class="fas fa-spa"></i>
                         </div>
-                        <h3>Garden Soil</h3>
-                        <p>Premium quality soil, fertilizers, and gardening essentials.</p>
+                        <h3>Sedation Dentistry</h3>
+                        <p>Comfortable and anxiety-free dental experiences.</p>
                     </div>
                 </div>
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/unnamed (7).png" alt="Garden Tools">
+                        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=600" alt="Digital X-Rays">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-tools"></i>
+                            <i class="fas fa-x-ray"></i>
                         </div>
-                        <h3>Garden Tools</h3>
-                        <p>Essential gardening tools for both beginners and experts.</p>
+                        <h3>Digital X-Rays</h3>
+                        <p>Advanced imaging with minimal radiation exposure.</p>
                     </div>
                 </div>
                 <div class="highlight-card">
                     <div class="highlight-card-image">
-                        <img src="Img/unnamed (8).png" alt="Expert Advice">
+                        <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600" alt="Insurance Accepted">
                     </div>
                     <div class="highlight-card-content">
                         <div class="highlight-card-icon">
-                            <i class="fas fa-lightbulb"></i>
+                            <i class="fas fa-credit-card"></i>
                         </div>
-                        <h3>Expert Advice</h3>
-                        <p>Get professional guidance on plant care and gardening tips.</p>
+                        <h3>Insurance Accepted</h3>
+                        <p>We work with major insurance providers for your convenience.</p>
                     </div>
                 </div>
             </div>
@@ -289,32 +312,32 @@
         <div class="container">
             <div class="section-header">
                 <div class="section-label">Visuals</div>
-                <h2 class="section-title">Our Garden Gallery</h2>
+                <h2 class="section-title">Our Clinic Gallery</h2>
             </div>
             <div class="gallery-grid">
                 <div class="gallery-item">
-                    <img src="Img/hero.png" alt="Gallery 1">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800" alt="Clinic 1">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/hero2.png" alt="Gallery 2">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800" alt="Clinic 2">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/home2.png" alt="Gallery 3">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=800" alt="Clinic 3">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/unnamed (4).png" alt="Gallery 4">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=800" alt="Clinic 4">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/unnamed (5).png" alt="Gallery 5">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=800" alt="Clinic 5">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/unnamed (6).png" alt="Gallery 6">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=800" alt="Clinic 6">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/unnamed (7).png" alt="Gallery 7">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="Clinic 7">
                 </div>
                 <div class="gallery-item">
-                    <img src="Img/unnamed (8).png" alt="Gallery 8">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="Clinic 8">
                 </div>
             </div>
         </div>
@@ -324,50 +347,50 @@
         <div class="container">
             <div class="section-header">
                 <div class="section-label">Why Us</div>
-                <h2 class="section-title">Why Choose Mulberry Gardenhouse</h2>
+                <h2 class="section-title">Why Choose SmileCare Dental</h2>
             </div>
             <div class="why-choose-grid">
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
-                        <i class="fas fa-seedling"></i>
+                        <i class="fas fa-award"></i>
                     </div>
-                    <h4>Healthy Plants</h4>
-                    <p>All our plants are carefully nurtured and in perfect health.</p>
+                    <h4>Experienced Team</h4>
+                    <p>Our dentists have decades of combined experience in all dental specialties.</p>
                 </div>
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
-                        <i class="fas fa-hands-helping"></i>
+                        <i class="fas fa-star"></i>
                     </div>
-                    <h4>Expert Guidance</h4>
-                    <p>Get professional advice on plant care and maintenance.</p>
+                    <h4>5-Star Rated</h4>
+                    <p>Trusted by thousands of happy patients with excellent reviews.</p>
                 </div>
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
-                        <i class="fas fa-shopping-bag"></i>
+                        <i class="fas fa-tools"></i>
                     </div>
-                    <h4>Wide Variety</h4>
-                    <p>Huge collection of indoor, outdoor, and flowering plants.</p>
+                    <h4>Modern Equipment</h4>
+                    <p>Latest dental technology for precise and comfortable treatments.</p>
                 </div>
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
                         <i class="fas fa-heart"></i>
                     </div>
-                    <h4>Passionate Team</h4>
-                    <p>Plant lovers dedicated to helping you find the perfect green.</p>
+                    <h4>Patient-Focused</h4>
+                    <p>We listen to your needs and create personalized treatment plans.</p>
                 </div>
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
-                        <i class="fas fa-truck"></i>
+                        <i class="fas fa-hand-holding-usd"></i>
                     </div>
-                    <h4>Quality Products</h4>
-                    <p>Premium pots, soil, and gardening essentials available.</p>
+                    <h4>Affordable Pricing</h4>
+                    <p>Transparent pricing with flexible payment options available.</p>
                 </div>
                 <div class="why-choose-card">
                     <div class="why-choose-icon">
                         <i class="fas fa-smile"></i>
                     </div>
-                    <h4>Happy Customers</h4>
-                    <p>Join thousands of satisfied plant parents in Pune.</p>
+                    <h4>Beautiful Results</h4>
+                    <p>Transform your smile with our cosmetic dentistry expertise.</p>
                 </div>
             </div>
         </div>
@@ -376,7 +399,7 @@
     <section class="testimonials">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title" style="font-size: 48px;">We have some fans.</h2>
+                <h2 class="section-title" style="font-size: 48px;">What Our Patients Say</h2>
             </div>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
@@ -386,10 +409,10 @@
                         </div>
                         <div class="testimonial-author-info">
                             <h5>Priya Sharma</h5>
-                            <span>Plant Lover</span>
+                            <span>Patient</span>
                         </div>
                     </div>
-                    <p class="testimonial-text">"Best nursery in Pune! The plants are so healthy and the team is incredibly knowledgeable. Got my Monstera here and it's thriving!"</p>
+                    <p class="testimonial-text">"Best dental clinic I've ever visited! Dr. Sarah is incredibly gentle and thorough. The staff is friendly and the clinic is spotless. Highly recommend!"</p>
                     <div class="testimonial-rating">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -405,10 +428,10 @@
                         </div>
                         <div class="testimonial-author-info">
                             <h5>Rahul Deshmukh</h5>
-                            <span>Home Gardener</span>
+                            <span>Patient</span>
                         </div>
                     </div>
-                    <p class="testimonial-text">"Amazing collection of plants and pots! The staff helped me choose the perfect plants for my balcony. Highly recommend Mulberry Gardenhouse!"</p>
+                    <p class="testimonial-text">"I've always been afraid of dentists, but the team at SmileCare made me feel so comfortable. Great experience with my wisdom tooth extraction!"</p>
                     <div class="testimonial-rating">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -424,10 +447,10 @@
                         </div>
                         <div class="testimonial-author-info">
                             <h5>Ananya Patel</h5>
-                            <span>Plant Parent</span>
+                            <span>Patient</span>
                         </div>
                     </div>
-                    <p class="testimonial-text">"The quality of plants is outstanding! They also gave great care tips. My garden has never looked better. Will definitely be back for more!"</p>
+                    <p class="testimonial-text">"Got my teeth whitened here and the results are amazing! Dr. Sarah explained everything clearly. My smile has never looked better!"</p>
                     <div class="testimonial-rating">
                         <i class="fas fa-star"></i>
                         <i class="fas fa-star"></i>
@@ -443,11 +466,11 @@
     <section class="cta">
         <div class="container">
             <div class="cta-content">
-                <h2>Bring Green Home Today</h2>
-                <p>Discover our beautiful collection of plants and garden essentials. Your perfect green companion awaits!</p>
+                <h2>Ready for a Healthy Smile?</h2>
+                <p>Book your appointment today and experience the SmileCare Dental difference. Your journey to optimal oral health starts here!</p>
                 <div class="cta-buttons">
-                    <a href="#products" class="btn btn-primary btn-large">
-                        <i class="fas fa-seedling"></i> Explore Plants
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        <i class="fas fa-calendar-check"></i> Book Appointment
                     </a>
                     <a href="https://wa.me/919876543210" class="btn btn-secondary btn-large" target="_blank">
                         <i class="fab fa-whatsapp"></i> Contact Us
@@ -463,7 +486,7 @@
                 <div class="contact-info">
                     <div class="section-label">Get In Touch</div>
                     <h2 class="section-title">Contact Us</h2>
-                    <p class="contact-description">Ready to experience luxury in nature? Reach out to us for bookings and inquiries.</p>
+                    <p class="contact-description">Ready to schedule your appointment? Reach out to us today and let us help you achieve a healthy, beautiful smile.</p>
                     <div class="contact-details">
                         <div class="contact-detail">
                             <div class="contact-detail-icon">
@@ -471,7 +494,7 @@
                             </div>
                             <div>
                                 <h4>Location</h4>
-                                <p><a href="https://share.google/6QXRkw2Np25rnnzgp" target="_blank" style="color: inherit; text-decoration: none;">Mulberry Gardenhouse, Pune, Maharashtra, India</a></p>
+                                <p><a href="https://share.google/6QXRkw2Np25rnnzgp" target="_blank" style="color: inherit; text-decoration: none;">SmileCare Dental Clinic, Pune, Maharashtra, India</a></p>
                             </div>
                         </div>
                         <div class="contact-detail">
@@ -498,7 +521,7 @@
                             </div>
                             <div>
                                 <h4>Instagram</h4>
-                                <p><a href="https://instagram.com/mulberrygardenhouse" target="_blank">@mulberrygardenhouse</a></p>
+                                <p><a href="https://instagram.com/smilecaredental" target="_blank">@smilecaredental</a></p>
                             </div>
                         </div>
                     </div>
@@ -523,18 +546,20 @@
             <div class="footer-content">
                 <div class="footer-brand">
                     <div class="footer-logo">
-                        <img src="https://lh3.googleusercontent.com/a-/ALV-UjVCb5gf1suGrXEKTHyE9aeC5VA5Xr9eGXB6FTRtjDbwcvrBEvY=w72-h72-p-rp-mo-br100" alt="Mulberry Gardenhouse Logo" class="footer-logo-image">
-                        <h3>MULBERRY GARDENHOUSE</h3>
+                        <div class="footer-logo-image" style="display: flex; align-items: center; justify-content: center; background: var(--color-primary);">
+                            <i class="fas fa-tooth" style="font-size: 24px; color: white;"></i>
+                        </div>
+                        <h3>SMILECARE DENTAL</h3>
                     </div>
-                    <p>Your premier garden shop and nursery in Pune. Premium plants, garden essentials, and expert gardening advice.</p>
+                    <p>Your trusted dental clinic in Pune. Comprehensive dental care with modern technology and compassionate service.</p>
                     <div class="footer-social">
-                        <a href="https://instagram.com/mulberrygardenhouse" target="_blank" class="social-link">
+                        <a href="https://instagram.com/smilecaredental" target="_blank" class="social-link">
                             <i class="fab fa-instagram"></i>
                         </a>
                         <a href="https://wa.me/919876543210" target="_blank" class="social-link">
                             <i class="fab fa-whatsapp"></i>
                         </a>
-                        <a href="https://facebook.com/mulberrygardenhouse" target="_blank" class="social-link">
+                        <a href="https://facebook.com/smilecaredental" target="_blank" class="social-link">
                             <i class="fab fa-facebook-f"></i>
                         </a>
                     </div>
@@ -544,7 +569,7 @@
                     <ul>
                         <li><a href="#home">Home</a></li>
                         <li><a href="#about">About</a></li>
-                        <li><a href="#products">Plants & Products</a></li>
+                        <li><a href="#services">Services</a></li>
                         <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
@@ -559,7 +584,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Mulberry Gardenhouse. All rights reserved.</p>
+                <p>&copy; 2025 SmileCare Dental Clinic. All rights reserved.</p>
             </div>
         </div>
     </footer>
